@@ -1,0 +1,82 @@
+month,market,market_id,price_type,product,source_commodity,source_date,source_unit,source_price_kes,kes_per_kg
+2024-01,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4203.0,46.7
+2024-01,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-01-15,50 KG,3000.0,60.0
+2024-01,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4590.0,51.0
+2024-01,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4100.14,45.55711111111111111111111111
+2024-01,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-01-15,50 KG,3140.0,62.8
+2024-02,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,4050.0,45.0
+2024-02,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,2315.0,46.3
+2024-02,Kaanwa (Tharaka Nithi),5668,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,2250.0,25.0
+2024-02,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,3200.4,35.56
+2024-02,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,4000.0,80.0
+2024-02,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,3790.0,75.8
+2024-03,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,2799.9,31.11
+2024-03,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,2700.0,30.0
+2024-03,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-03-15,50 KG,2000.0,40.0
+2024-03,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,3587.0,39.85555555555555555555555556
+2024-03,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-03-15,50 KG,4728.0,94.56
+2024-04,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,4680.0,52.0
+2024-04,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-04-15,50 KG,2750.0,55.0
+2024-04,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,2700.0,30.0
+2024-04,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,2700.0,30.0
+2024-04,Wakulima (Nairobi),5698,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,3870.0,43.0
+2024-04,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-04-15,50 KG,5384.0,107.68
+2024-05,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-05-15,90 KG,3658.0,40.64444444444444444444444444
+2024-05,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-05-15,50 KG,2986.0,59.72
+2024-05,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-05-15,90 KG,2700.0,30.0
+2024-05,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-05-15,50 KG,2327.0,46.54
+2024-06,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,3960.0,44.0
+2024-06,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-06-15,50 KG,2429.0,48.58
+2024-06,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,4000.0,44.44444444444444444444444444
+2024-06,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,2700.0,30.0
+2024-06,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,3409.0,37.87777777777777777777777778
+2024-07,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,3125.0,62.5
+2024-07,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,2500.0,50.0
+2024-07,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-07-15,90 KG,3150.0,35.0
+2024-07,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,2322.0,46.44
+2024-08,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-08-15,90 KG,3787.0,42.07777777777777777777777778
+2024-08,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-08-15,90 KG,3150.0,35.0
+2024-08,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-08-15,50 KG,2586.0,51.72
+2024-09,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-09-15,50 KG,2900.0,58.0
+2024-09,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-09-15,90 KG,3150.0,35.0
+2024-09,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-09-15,50 KG,2051.0,41.02
+2024-10,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-10-15,90 KG,3375.0,37.5
+2024-10,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-10-15,50 KG,1944.5,38.89
+2024-12,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3950.1,43.89
+2024-12,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3600.0,40.0
+2024-12,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3899.7,43.33
+2024-12,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-12-15,50 KG,3940.0,78.8
+2025-01,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-01-15,90 KG,3960.0,44.0
+2025-01,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-01-15,90 KG,4416.3,49.07
+2025-01,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-01-15,50 KG,4000.0,80.0
+2025-02,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-02-15,90 KG,4260.24,47.336
+2025-02,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-02-15,50 KG,3192.86,63.8572
+2025-03,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-03-15,50 KG,2000.0,40.0
+2025-03,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-03-15,90 KG,4500.0,50.0
+2025-03,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-03-15,90 KG,4400.1,48.89
+2025-03,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-03-15,50 KG,4200.0,84.0
+2025-04,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2025-04-15,90 KG,4275.0,47.5
+2025-04,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-04-15,90 KG,4500.0,50.0
+2025-04,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-04-15,50 KG,4675.0,93.5
+2025-05,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,2208.5,44.17
+2025-05,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,2750.0,55.0
+2025-05,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-05-15,90 KG,4860.0,54.0
+2025-05,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-05-15,90 KG,5499.9,61.11
+2025-05,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,4850.0,97.0
+2025-05,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,1941.0,38.82
+2025-06,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-06-15,90 KG,4950.0,55.0
+2025-07,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-07-15,90 KG,4749.75,52.775
+2025-07,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-07-15,90 KG,5300.1,58.89
+2025-07,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-07-15,50 KG,3375.0,67.5
+2025-08,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-08-15,90 KG,4400.1,48.89
+2025-08,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-08-15,90 KG,5200.2,57.78
+2025-09,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-09-15,90 KG,4500.0,50.0
+2025-09,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-09-15,50 KG,3500.0,70.0
+2025-10,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-10-15,50 KG,2625.0,52.5
+2025-11,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-11-15,90 KG,4000.0,44.44444444444444444444444444
+2025-11,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-11-15,50 KG,4300.0,86.0
+2026-01,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2026-01-15,90 KG,4400.1,48.89
+2026-01,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2026-01-15,50 KG,4750.0,95.0
+2026-02,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2026-02-15,90 KG,4599.9,51.11
+2026-02,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2026-02-15,90 KG,5200.2,57.78
+2026-02,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2026-02-15,50 KG,5750.0,115.0
